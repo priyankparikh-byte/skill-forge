@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Engineering Skills Academy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <div class="nav-logo">
+                        <h2><i class="fas fa-graduation-cap"></i> SkillForge</h2>
+                    </div>
+                </a>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <div class="nav-right" id="navRight">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="login-btn" onclick="window.location.href='login.html'">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <span>Login</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <p class="hero-reassurance">Doubting your degree you chose? Don't worry!</p>
+                    <h1 class="hero-title">Building skills for tomorrow's engineers!</h1>
+                    <p class="hero-text">Upskill with hands-on training, gaining industry-ready skills through expert
+                        mentorship and tailored projects to drive your career growth.</p>
+                    <button class="cta-button" onclick="window.location.href='login.html'">Get started</button>
+                </div>
+                <div class="hero-image">
+                    <div class="image-frame">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f750465d-d0ee-4277-be4b-65cdba468e6e.png"
+                            alt="Engineering students collaborating on a project in a modern lab environment with laptops and equipment" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="domain-section">
+        <div class="container">
+            <h2 class="section-title">Select your domain</h2>
+
+            <div class="search-container">
+                <input type="text" class="search-bar" placeholder="Search for domains..." />
+            </div>
+
+            <div class="cards-container">
+                <div class="domain-card">
+                    <div class="card-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="card-title">Software Engineering</h3>
+                    <p class="card-description">Develop applications, algorithms, and systems</p>
+                </div>
+
+                <div class="domain-card">
+                    <div class="card-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="card-title">Hardware Engineering</h3>
+                    <p class="card-description">Design and develop electronic systems</p>
+                </div>
+
+                <div class="domain-card">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="card-title">AI & Machine Learning</h3>
+                    <p class="card-description">Build intelligent systems and algorithms</p>
+                </div>
+
+                <div class="domain-card">
+                    <div class="card-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="card-title">Cybersecurity</h3>
+                    <p class="card-description">Protect systems and networks from threats</p>
+                </div>
+
+                <div class="domain-card">
+                    <div class="card-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="card-title">Data Science</h3>
+                    <p class="card-description">Extract insights from complex data sets</p>
+                </div>
+
+                <div class="domain-card">
+                    <div class="card-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="card-title">Cloud Computing</h3>
+                    <p class="card-description">Design and manage cloud infrastructure</p>
+                </div>
+
+                <div class="domain-card">
+                    <div class="card-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="card-title">Robotics</h3>
+                    <p class="card-description">Design and build automated systems</p>
+                </div>
+
+                <div class="domain-card">
+                    <div class="card-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="card-title">Mobile Development</h3>
+                    <p class="card-description">Create applications for mobile devices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="companies-section">
+        <div class="container">
+            <h2 class="companies-title">Prepare for <u>40+ Companies</u> Indiawide and <u>20+ companies</u> worldwide
+            </h2>
+
+            <div class="marquee-container">
+                <div class="marquee">
+                    <!-- First set of companies -->
+                    <div class="company-card">
+                        <img src="src/google.png" alt="Google company logo" class="company-logo" />
+                        <div class="company-name">Google</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/microsoft.png" alt="Microsoft company logo" class="company-logo" />
+                        <div class="company-name">Microsoft</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/amazon.png" alt="Amazon company logo" class="company-logo" />
+                        <div class="company-name">Amazon</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/apple.svg" alt="Apple company logo" class="company-logo" />
+                        <div class="company-name">Apple</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/meta.jpg" alt="Meta company logo" class="company-logo" />
+                        <div class="company-name">Meta</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/netflix.png" alt="Netflix company logo" class="company-logo" />
+                        <div class="company-name">Netflix</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/Infosys.png" alt="Infosys company logo" class="company-logo" />
+                        <div class="company-name">Infosys</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/tcs.webp" alt="TCS company logo" class="company-logo" />
+                        <div class="company-name">TCS</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/wipro.png" alt="Wipro company logo" class="company-logo" />
+                        <div class="company-name">Wipro</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/accenture.png" alt="Accenture company logo" class="company-logo" />
+                        <div class="company-name">Accenture</div>
+                    </div>
+
+                    <!-- Duplicate set for seamless looping -->
+                    <div class="company-card">
+                        <img src="src/google.png" alt="Google company logo" class="company-logo" />
+                        <div class="company-name">Google</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/microsoft.png" alt="Microsoft company logo" class="company-logo" />
+                        <div class="company-name">Microsoft</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/amazon.png" alt="Amazon company logo" class="company-logo" />
+                        <div class="company-name">Amazon</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/apple.svg" alt="Apple company logo" class="company-logo" />
+                        <div class="company-name">Apple</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/meta.jpg" alt="Meta company logo" class="company-logo" />
+                        <div class="company-name">Meta</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/netflix.png" alt="Netflix company logo" class="company-logo" />
+                        <div class="company-name">Netflix</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/Infosys.png" alt="Infosys company logo" class="company-logo" />
+                        <div class="company-name">Infosys</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/tcs.webp" alt="TCS company logo" class="company-logo" />
+                        <div class="company-name">TCS</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/wipro.png" alt="Wipro company logo" class="company-logo" />
+                        <div class="company-name">Wipro</div>
+                    </div>
+                    <div class="company-card">
+                        <img src="src/accenture.png" alt="Accenture company logo" class="company-logo" />
+                        <div class="company-name">Accenture</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-number">40+</div>
+                    <div class="stat-label">Indian Companies</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">Global Companies</div>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <section class="trainings-section">
+        <div class="container">
+            <div class="trainings-texts">
+                <p class="pre-title">Confused on</p>
+                <h2 class="title">How does Trainings work ?</h2>
+                <p class="description">
+                    Learn how our industrial training program works in just three steps - from enrollment to hands on
+                    projects to earning certification and internships.
+                </p>
+            </div>
+            <div class="trainings-content">
+                <div class="trainings-image">
+                    <img src="src/how-trainings-work.png" alt="Training program illustration" />
+                </div>
+                <div class="trainings-steps">
+                    <div class="step">
+                        <h3 class="step-title"><u>Enroll in the program</u></h3>
+                        <p class="step-text">
+                            Choose a program that aligns with your goals and join our supportive community of mentor and
+                            peers.
+                        </p>
+                    </div>
+                    <div class="step">
+                        <h3 class="step-title"><u>Learn & Apply</u></h3>
+                        <p class="step-text">
+                            Engage in live sessions and real-world industry projects led by experts.
+                        </p>
+                    </div>
+                    <div class="step">
+                        <h3 class="step-title"><u>Certify & Intern</u></h3>
+                        <p class="step-text">
+                            Earn your certification and access internship & job opportunities to jumpstart your career.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="upskillment-section">
+        <div class="container">
+            <h2 class="section-title" style="margin-bottom: 3rem; text-align: center;">
+                You can focus on upskillment
+            </h2>
+            <div class="upskillment-stats">
+                <div class="stat-box">
+                    <div class="stat-number">40+</div>
+                    <div class="stat-label">Industrial Trainings</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">48k+</div>
+                    <div class="stat-label">Mentees Enrolled</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">1900+</div>
+                    <div class="stat-label">Reach</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Internship Opportunities</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add this new Training Programs section after the upskillment-section -->
+    <section class="training-programs-section">
+        <div class="programs-container">
+            <div class="programs-header">
+                <h2 class="programs-title">Our Training Programs</h2>
+                <p class="programs-description">
+                    Join expert-led training programs with live sessions, industry projects, and certificates.
+                    Build job ready skills and access exclusive internships for career growth.
+                </p>
+            </div>
+            <div class="programs-grid">
+                <!-- Data Science Program -->
+                <div class="program-card">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/40b26bc6-1855-4dc5-bade-308dee0473cb.png"
+                        alt="Data science course with analytics dashboard visualization and machine learning concepts"
+                        class="program-image">
+                    <div class="program-content">
+                        <h3 class="program-title">Data Science & AI</h3>
+                        <p class="program-description">
+                            Master machine learning algorithms and data visualization techniques with hands-on projects.
+                        </p>
+
+                        <div class="program-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-text">4.8 (124 reviews)</span>
+                        </div>
+                        <div class="program-details">
+                            <div class="duration">
+                                <i class="far fa-clock"></i>
+                                <span>12 weeks</span>
+                            </div>
+                            <div class="price">
+                                <i class="fas fa-tag"></i>
+                                <span>$299</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-container">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">ML Algorithms</span>
+                            <span class="skill-tag">Data Visualization</span>
+                        </div>
+
+                        <button class="program-button">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div><!-- Web Development Program -->
+                <div class="program-card">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e1aeab6f-6712-4575-863c-12dcf4f7976d.png"
+                        alt="Web development course showing modern website interface with code editor in background"
+                        class="program-image">
+                    <div class="program-content">
+                        <h3 class="program-title">Full Stack Development</h3>
+                        <p class="program-description">
+                            Build dynamic web applications with modern frameworks and tools in this comprehensive
+                            program.
+                        </p>
+
+                        <div class="program-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.9 (98 reviews)</span>
+                        </div>
+
+                        <div class="program-details">
+                            <div class="duration">
+                                <i class="far fa-clock"></i>
+                                <span>16 weeks</span>
+                            </div>
+                            <div class="price">
+                                <i class="fas fa-tag"></i>
+                                <span>$349</span>
+                            </div>
+                        </div>
+                        <div class="skills-container">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">MongoDB</span>
+                        </div>
+
+                        <button class="program-button">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <!-- UX/UI Design Program -->
+                <div class="program-card">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7f0b1fea-64e1-43d4-b959-dc567a88a8e6.png"
+                        alt="UX/UI design course featuring user interface mockups and design tools workspace"
+                        class="program-image">
+                    <div class="program-content">
+                        <h3 class="program-title">UX/UI Design</h3>
+                        <p class="program-description">
+                            Create stunning user experiences with industry-standard design principles and tools.
+                        </p>
+
+                        <div class="program-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span class="rating-text">4.7 (87 reviews)</span>
+                        </div>
+                        <div class="program-details">
+                            <div class="duration">
+                                <i class="far fa-clock"></i>
+                                <span>10 weeks</span>
+                            </div>
+                            <div class="price">
+                                <i class="fas fa-tag"></i>
+                                <span>$279</span>
+                            </div>
+                        </div>
+
+                        <div class="skills-container">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">User Research</span>
+                            <span class="skill-tag">Prototyping</span>
+                        </div>
+
+                        <button class="program-button">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <button class="all-programs-btn">See All Programs</button>
+        </div>
+    </section>
+
+    <section class="edge-section">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center; margin-bottom: 3rem;">
+                What gives us the edge then ?
+            </h2>
+            <div class="edge-cards-row three-cards">
+                <div class="edge-card">
+                    <h3 class="edge-card-title">Real-world learning</h3>
+                    <p class="edge-card-text">
+                        Gain practical experience through industrial grade projects and case studies
+                    </p>
+                </div>
+                <div class="edge-card">
+                    <h3 class="edge-card-title">Doubt support</h3>
+                    <p class="edge-card-text">
+                        Dedicated sessions to resolve queries effectively
+                    </p>
+                </div>
+                <div class="edge-card">
+                    <h3 class="edge-card-title">Career boost</h3>
+                    <p class="edge-card-text">
+                        Certifications and internship opportunities to jumpstart your career
+                    </p>
+                </div>
+            </div>
+            <div class="edge-cards-row two-cards">
+                <div class="edge-card wide-card">
+                    <h3 class="edge-card-title">Comprehensive skills</h3>
+                    <p class="edge-card-text">
+                        Develop industry relevant skills through hand-on practice and in-depth analysis
+                    </p>
+                </div>
+                <div class="edge-card wide-card">
+                    <h3 class="edge-card-title">Expert-led training</h3>
+                    <p class="edge-card-text">
+                        Learn from experienced industry mentors with live and recorded sessions for flexibility.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="testimonials-header">
+                <p class="testimonials-subtitle">Hear our</p>
+                <h2 class="testimonials-title">Voices of success</h2>
+                <p class="testimonials-description">
+                    Discover what our students have to say about their journey with us
+                </p>
+            </div>
+            <div class="testimonials-slider-container">
+                <div class="testimonials-slider">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "The Data Science program transformed my career. The hands-on projects and expert mentorship
+                            helped me land a job at Google within 3 months of completing the course!"
+                        </p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Rahul Sharma</h4>
+                            <p class="author-role">Data Scientist at Google</p>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "As a career switcher, I was nervous about breaking into tech. The Full Stack Development
+                            program gave me the confidence and skills I needed to succeed as a developer at Microsoft."
+                        </p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Priya Patel</h4>
+                            <p class="author-role">Software Engineer at Microsoft</p>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "The UX/UI Design course exceeded my expectations. The portfolio I built during the program
+                            helped me secure a position at a top design agency with a 40% salary increase."
+                        </p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Amit Kumar</h4>
+                            <p class="author-role">UX Designer at DesignCraft</p>
+                        </div>
+                    </div>
+                    <!-- Testimonial 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "The doubt resolution sessions were incredibly helpful. Mentors were always available and
+                            explained complex cybersecurity concepts in a way that was easy to understand."
+                        </p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Neha Singh</h4>
+                            <p class="author-role">Security Analyst at Cisco</p>
+                        </div>
+                    </div>
+                    <!-- Testimonial 5 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <p class="testimonial-text">
+                            "The internship opportunity after completing the AI program was a game-changer for me. I
+                            gained real industry experience that made my resume stand out to employers."
+                        </p>
+                        <div class="testimonial-author">
+                            <h4 class="author-name">Vikram Mehta</h4>
+                            <p class="author-role">AI Specialist at NVIDIA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-button prev-button" aria-label="Previous testimonial">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="slider-dots"></div>
+                <button class="slider-button next-button" aria-label="Next testimonial">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2025 My Equation. All rights reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleCredentialResponse(response) {
+            // You can decode the JWT to get user info if needed
+            localStorage.setItem('paradox_logged_in', 'true');
+            // Optionally, decode and store email
+            // let payload = JSON.parse(atob(response.credential.split('.')[1]));
+            // localStorage.setItem('paradox_user_email', payload.email);
+            window.location.href = "index.html";
+        }
+    </script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script src="assets/script.js"></script>
+</body>
+
+</html>
